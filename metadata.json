@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Declaração de Residência",
+  "description": "Uma aplicação para coletar dados cadastrais e gerar declarações de residência e fichas em PDF com controle de acesso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
